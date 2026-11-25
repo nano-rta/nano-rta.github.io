@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("partials/head.ejs") %>
+</head>
+<body>
+    <header>
+        <h1>Cybersecurity</h1>
+        <%- include("partials/nav.ejs") %>
+    </header>
+
+    <main>
+        <article>
+            <h2>Latest Cyber Attacks</h2>
+            <figure>
+                <img src="/img/shield.jpg" alt="A glowing digital shield on a circuit board">
+                <figcaption>New holes found in software, straight from the NVD list.</figcaption>
+            </figure>
+            <p>These are real cyber holes that were just made public. They come from the National Vulnerability Database (NVD) Web API.</p>
+
+            <% if (cves) { %>
+                <% for (let cve of cves) { %>
+                    <article class="card">
+                        <h3><%= cve.id %></h3>
+                        <p><%= cve.desc %></p>
+                    </article>
+                <% } %>
+            <% } else { %>
+                <p>Could not load the latest attacks. Try again later.</p>
+            <% } %>
+        </article>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://services.nvd.nist.gov/rest/json/cves/2.0">National Vulnerability Database (NVD) API</a></li>
+        </ul>
+    </main>
+
+    <%- include("partials/footer.ejs") %>
+</body>
+</html>

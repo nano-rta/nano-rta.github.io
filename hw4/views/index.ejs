@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("partials/head.ejs") %>
+</head>
+<body>
+    <header>
+        <h1>Cybersecurity</h1>
+        <%- include("partials/nav.ejs") %>
+    </header>
+
+    <main>
+        <article>
+            <h2>What is Cybersecurity?</h2>
+            <figure>
+                <img src="/img/shield.jpg" alt="A glowing digital shield on a circuit board">
+                <figcaption>Protecting computers, phones, and data from online attacks.</figcaption>
+            </figure>
+            <p>Cybersecurity is the practice of protecting computers, phones, networks, and data from attacks and theft. Every time you go online, log in to school, or send a message, your information travels through systems that need protection.</p>
+            <p>It matters because so much of life is online now: school work, bank accounts, photos, and jobs. If someone breaks in, they can steal private information, lock your files, or pretend to be you.</p>
+
+            <h3>Three Big Ideas</h3>
+            <p>People who work in cybersecurity often talk about three goals:</p>
+            <ul>
+                <li><strong>Keep it private:</strong> only the right people can see your information.</li>
+                <li><strong>Keep it correct:</strong> nobody changes your information without permission.</li>
+                <li><strong>Keep it working:</strong> you can reach your information when you need it.</li>
+            </ul>
+
+            <aside>
+                <p>Tip: use a different password for each account.</p>
+            </aside>
+
+            <blockquote>
+                <p>Most attacks work because someone clicked something they should not have.</p>
+            </blockquote>
+
+            <h2>Why I Picked This Topic</h2>
+            <p>I picked cybersecurity because I am online every day, and I want to learn how to keep my accounts and my information safe.</p>
+
+            <p>On the other pages of this site, you can learn about common threats, how to protect yourself, and jobs in cybersecurity.</p>
+
+            <h2>Quote of the Day</h2>
+            <blockquote>
+                <p>"<%= quote.text %>"</p>
+                <p>- <%= quote.author %></p>
+            </blockquote>
+        </article>
+
+        <h2>Sources</h2>
+        <ul>
+            <li><a href="https://www.cisa.gov/">Cybersecurity and Infrastructure Security Agency (CISA)</a></li>
+            <li><a href="https://www.nist.gov/cyberframework">NIST Cybersecurity Framework</a></li>
+            <li><a href="https://staysafeonline.org/">National Cybersecurity Alliance</a></li>
+        </ul>
+    </main>
+
+    <%- include("partials/footer.ejs") %>
+</body>
+</html>
